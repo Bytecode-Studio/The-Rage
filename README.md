@@ -8,9 +8,10 @@
 <img src="https://img.shields.io/badge/online-sobreviventes%20ao%20vivo-e8e0d6?style=flat-square&labelColor=140a0a" alt="Online">
 </p>
 <p>
-<a href="https://the-rage.company"><img src="https://img.shields.io/badge/%E2%96%B6%20Jogar%20no%20navegador-c8161e?style=for-the-badge" alt="Jogar no navegador"></a>
+<a href="https://the-rage.company/play"><img src="https://img.shields.io/badge/%E2%96%B6%20Jogar%20no%20navegador-c8161e?style=for-the-badge" alt="Jogar no navegador"></a>
+<a href="https://the-rage.company"><img src="https://img.shields.io/badge/%E2%9C%A6%20Site%20do%20jogo-e8e0d6?style=for-the-badge" alt="Site do jogo"></a>
 </p>
-<p><a href="https://the-rage.company"><b>the-rage.company</b></a><br><sub>Grátis, sem instalar nada. No celular, vira app na tela de início.</sub></p>
+<p><a href="https://the-rage.company"><b>the-rage.company</b></a><br><sub>O site do jogo, com a história, o bunker, o mapa e a galeria. Grátis, sem instalar nada.</sub></p>
 </div>
 
 ---
@@ -184,11 +185,13 @@ Não existe nenhum arquivo de arte comprado ou baixado no jogo. Tudo é gerado p
 
 | Onde | Como |
 | --- | --- |
-| **Computador** | [Jogue no navegador](https://the-rage.company), sem instalar nada |
-| **Android** | Abra [the-rage.company](https://the-rage.company) e escolha *Instalar app* |
-| **iPhone e iPad** | Abra [the-rage.company](https://the-rage.company) no Safari, toque em *Compartilhar* e em *Adicionar à Tela de Início* |
+| **Computador** | [Jogue no navegador](https://the-rage.company/play), sem instalar nada |
+| **Android** | Abra [the-rage.company/play](https://the-rage.company/play) e escolha *Instalar app* |
+| **iPhone e iPad** | Abra [the-rage.company/play](https://the-rage.company/play) no Safari, toque em *Compartilhar* e em *Adicionar à Tela de Início* |
 
-O jogo se atualiza sozinho. A conta é criada na hora, sem cadastro; entrar com o Google (opcional) leva o seu bunker para outros aparelhos.
+O jogo se atualiza sozinho. A conta é criada na hora, sem cadastro; **Entrar com Google** (opcional) leva o seu bunker para outros aparelhos e reserva o seu nome, que é único.
+
+> Abriu pelo Instagram ou outro app? Toque nos três pontinhos e escolha *Abrir no navegador*: o navegador desses apps não deixa o jogo em tela cheia nem deitado.
 
 <details>
 <summary><b>Controles no computador</b></summary>
@@ -243,7 +246,7 @@ THE RAGE is a first-person survival and extraction game in 3D pixel art, played 
 
 Your bunker shows everything you own: every gun on its own spot of the wall, food and medicine on the shelves, scrap on the workbench, where you craft bandages, grenades, ammo, guns and a tactical backpack. Other survivors share your raid live, leave notes on the map and drop their loot when they die. Weekly leaderboard, a community goal and a daily event for everyone.
 
-Play for free at [the-rage.company](https://the-rage.company).
+Play for free at [the-rage.company/play](https://the-rage.company/play) · website: [the-rage.company](https://the-rage.company).
 
 </details>
 

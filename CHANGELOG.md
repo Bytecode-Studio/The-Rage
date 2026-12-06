@@ -3,6 +3,10 @@
 > THE RAGE está em desenvolvimento. A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível.
 
 ## 2026-12-06
+- Site novo do jogo em the-rage.company, com a floresta escura no fundo. O jogo agora fica em the-rage.company/play.
+- Entrar com Google, com nome único escolhido no primeiro login.
+- Fim de raid com o resumo no bunker, extrações que fecham uma por vez, bombardeio nos 3 minutos finais e a bomba nuclear no fim.
+- Ícones da mochila e do esconderijo em 3D.
 - O menu virou o bunker em 3D: arsenal, estantes, bancada e a janela para a mata mostram tudo o que você tem.
 - Bancada para fabricar bandagem, molotov, granada, pilhas, munição, Mosin, escopeta e mochila tática.
 - Kit sorteado para quem está sem nada. A primeira raid já vem com um.
