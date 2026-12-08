@@ -87,7 +87,7 @@ Tecido e álcool viram bandagem. Sucata, fios e fita viram granada. Peças de ar
 </td>
 <td width="50%" valign="top">
 <h3>🎲 Sem nada?</h3>
-Sorteie um kit: uma arma principal, uma pistola, munição e o básico para não morrer de fome. Se voltar vivo, ele é seu.
+Sorteie um kit: uma arma simples, uma pistola, munição e o básico para se curar. Se voltar vivo, ele é seu.
 </td>
 </tr>
 </table>
@@ -181,6 +181,23 @@ Não existe nenhum arquivo de arte comprado ou baixado no jogo. Tudo é gerado p
 
 ---
 
+## Como foi feito
+
+THE RAGE é um jogo 100% web: roda direto no navegador, sem plugin e sem instalar nada, e o mesmo código serve o PC e o celular.
+
+| | |
+| --- | --- |
+| **Linguagem e build** | JavaScript moderno (módulos ES) empacotado com [Vite](https://vite.dev) |
+| **3D** | [Three.js](https://threejs.org) sobre WebGL, com a cena desenhada em baixa resolução e ampliada pixel a pixel para o visual de pixel art 3D |
+| **Personagens e bichos** | Modelados por código com campos de distância (SDF), sem arquivos de modelo, e animados de forma procedural com cinemática inversa |
+| **Mundo** | Cidade, vilas, base militar e mata gerados por código a partir de plantas e regras, com níveis de detalhe para rodar leve no celular |
+| **Som** | Sintetizado em tempo real com a Web Audio API, com parte do trabalho em Web Workers para não travar o jogo |
+| **Online** | Um servidor em tempo real cuida da presença na raid, dos bilhetes, dos corpos, do placar e do evento do dia |
+| **Celular** | Controles de toque com multitoque, tela cheia e trava em paisagem. A base deles virou uma biblioteca aberta: [bytecode-touch](https://github.com/Bytecode-Studio/bytecode-touch) |
+| **Instalação** | Web app (PWA) que se instala na tela inicial e se atualiza sozinho |
+
+---
+
 ## Como jogar
 
 | Onde | Como |
@@ -205,7 +222,7 @@ O jogo se atualiza sozinho. A conta é criada na hora, sem cadastro; **Entrar co
 | `Q` / `E` | Inclinar | `R` | Recarregar |
 | `1` / `2` | Principal / pistola | `B` | Modo de tiro |
 | `F` | Vasculhar, pegar, abrir porta, chamar o resgate | `G` / `4` | Arremessar / trocar granada e molotov |
-| `5` `6` `H` | Comer, beber, curar | `L` | Lanterna |
+| `5` `6` `H` | Comer, beber, curar (tudo recupera vida) | `L` | Lanterna |
 | `Tab` | Mochila | `M` | Mapa |
 | `Esc` | Pausa | `P` | Resolução |
 
@@ -215,24 +232,11 @@ O jogo se atualiza sozinho. A conta é criada na hora, sem cadastro; **Entrar co
 <summary><b>Controles no celular</b></summary>
 <br>
 
-Analógico à esquerda (empurre até o fim para correr), arraste a tela para olhar, botão grande para atirar. Vasculhar e lanterna são automáticos. Quando agarrarem você, **agite o analógico** para se soltar.
+Analógico à esquerda (empurre até o fim para correr), arraste a tela para olhar, botão grande para atirar (arraste nele para mirar enquanto atira). À direita ficam recarregar, agachar (segure para deitar) e pular; à esquerda, mira e granada. No alto, ao lado da pausa: arma, bolsa e lanterna. Vasculhar, abrir portas e chamar o resgate são automáticos. Quando agarrarem você, **agite o analógico** para se soltar.
+
+Na primeira raid, um tutorial curto mostra o que cada botão faz.
 
 </details>
-
----
-
-## Para divulgar
-
-Imagens e vídeos no formato stories (1080x1920), prontos para postar: [`divulgacao/`](divulgacao).
-
-<table>
-<tr>
-<td width="25%"><img src="vitrine/story-01_capa.webp" alt="Story: A raiva voltou"></td>
-<td width="25%"><img src="vitrine/story-03_chuva.webp" alt="Story: Não erre o primeiro tiro"></td>
-<td width="25%"><img src="vitrine/story-06_arsenal.webp" alt="Story: Monte seu arsenal"></td>
-<td width="25%"><img src="vitrine/story-09_jogue.webp" alt="Story: Jogue grátis"></td>
-</tr>
-</table>
 
 ---
 
@@ -245,6 +249,8 @@ Imagens e vídeos no formato stories (1080x1920), prontos para postar: [`divulga
 THE RAGE is a first-person survival and extraction game in 3D pixel art, played in the browser on PC and phone. Pack your bag in the bunker, raid the city, the woods and the military base, then reach the flare and call the chopper. Extract and everything you carry is yours. Die and you lose it all.
 
 Your bunker shows everything you own: every gun on its own spot of the wall, food and medicine on the shelves, scrap on the workbench, where you craft bandages, grenades, ammo, guns and a tactical backpack. Other survivors share your raid live, leave notes on the map and drop their loot when they die. Weekly leaderboard, a community goal and a daily event for everyone.
+
+Built for the web with Three.js and Vite: code-sculpted (SDF) characters, procedural animation, synthesized audio and touch controls, now open source as [bytecode-touch](https://github.com/Bytecode-Studio/bytecode-touch).
 
 Play for free at [the-rage.company/play](https://the-rage.company/play) · website: [the-rage.company](https://the-rage.company).
 

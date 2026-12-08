@@ -2,6 +2,14 @@
 
 > THE RAGE está em desenvolvimento. A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível.
 
+## 2026-12-07
+- Tudo é vida: não existe mais fome nem sede. Comida e água recuperam um pouco de vida, bandagem recupera mais, e a vida volta sozinha, devagar, até a metade.
+- Kit sorteado só com armas simples: as melhores armas são as que você traz de volta.
+- Tutorial na primeira raid de cada jogador.
+- No celular: botão de lanterna, os botões de arma, bolsa e lanterna ao lado da pausa e o botão de atirar mais perto do centro.
+- Menus que cabem inteiros em telas pequenas.
+- Cidade e vilas carregam sem engasgos.
+
 ## 2026-12-06
 - Site novo do jogo em the-rage.company, com a floresta escura no fundo. O jogo agora fica em the-rage.company/play.
 - Entrar com Google, com nome único escolhido no primeiro login.
