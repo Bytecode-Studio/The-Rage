@@ -1,7 +1,7 @@
 <div align="center">
 <img src="vitrine/abertura.webp" width="880" alt="THE RAGE em pixel art vermelho, rasgado por garras e escorrendo sangue">
 <h2>Cepa Σ. A raiva voltou mais rápida, mais faminta e sem medo de nada.</h2>
-<p>Sobrevivência e extração em primeira pessoa, em pixel art 3D. Entre, saqueie, chegue ao resgate. Ou perca tudo.</p>
+<p>Sobrevivência e extração em primeira pessoa, com cara de desenho animado em 3D. Entre, saqueie, chegue ao resgate. Ou perca tudo.</p>
 <p>
 <img src="https://img.shields.io/badge/g%C3%AAnero-sobreviv%C3%AAncia%20%C2%B7%20extra%C3%A7%C3%A3o-b3121b?style=flat-square&labelColor=140a0a" alt="Sobrevivência e extração">
 <img src="https://img.shields.io/badge/plataforma-navegador%20%C2%B7%20PC%20e%20celular-948c88?style=flat-square&labelColor=140a0a" alt="Navegador, PC e celular">
@@ -177,7 +177,7 @@ Não existe nenhum arquivo de arte comprado ou baixado no jogo. Tudo é gerado p
 | **Animação** | Procedural: pés que acompanham a ladeira, mãos na arma, quedas e o infectado que levanta do chão |
 | **Cidade** | Montada a partir de plantas, com cômodos, escadas, móveis e portas que os infectados forçam |
 | **Som** | 100% sintetizado: vozes dos infectados, armas com eco, sirene, vento e chuva |
-| **Visual** | Pixel art 3D com luz realista, neblina, reflexo no chão molhado e sangue que fica |
+| **Visual** | Desenho animado em 3D: cores chapadas, traço de tinta, céu pintado e grama em tufos |
 
 ---
 
@@ -188,7 +188,7 @@ THE RAGE é um jogo 100% web: roda direto no navegador, sem plugin e sem instala
 | | |
 | --- | --- |
 | **Linguagem e build** | JavaScript moderno (módulos ES) empacotado com [Vite](https://vite.dev) |
-| **3D** | [Three.js](https://threejs.org) sobre WebGL, com a cena desenhada em baixa resolução e ampliada pixel a pixel para o visual de pixel art 3D |
+| **3D** | [Three.js](https://threejs.org) sobre WebGL, com luz em faixas e traço de desenho feitos em shader |
 | **Personagens e bichos** | Modelados por código com campos de distância (SDF), sem arquivos de modelo, e animados de forma procedural com cinemática inversa |
 | **Mundo** | Cidade, vilas, base militar e mata gerados por código a partir de plantas e regras, com níveis de detalhe para rodar leve no celular |
 | **Som** | Sintetizado em tempo real com a Web Audio API, com parte do trabalho em Web Workers para não travar o jogo |
@@ -246,7 +246,7 @@ Na primeira raid, um tutorial curto mostra o que cada botão faz.
 
 **Strain Σ. The rage is back: faster, hungrier and afraid of nothing.**
 
-THE RAGE is a first-person survival and extraction game in 3D pixel art, played in the browser on PC and phone. Pack your bag in the bunker, raid the city, the woods and the military base, then reach the flare and call the chopper. Extract and everything you carry is yours. Die and you lose it all.
+THE RAGE is a first-person survival and extraction game with a 3D cartoon look, played in the browser on PC and phone. Pack your bag in the bunker, raid the city, the woods and the military base, then reach the flare and call the chopper. Extract and everything you carry is yours. Die and you lose it all.
 
 Your bunker shows everything you own: every gun on its own spot of the wall, food and medicine on the shelves, scrap on the workbench, where you craft bandages, grenades, ammo, guns and a tactical backpack. Other survivors share your raid live, leave notes on the map and drop their loot when they die. Weekly leaderboard, a community goal and a daily event for everyone.
 

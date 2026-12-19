@@ -2,6 +2,14 @@
 
 > THE RAGE está em desenvolvimento. A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível.
 
+## 2026-12-19
+- O jogo inteiro agora é um desenho animado em 3D: mundo, personagens, armas, carros, bichos, menus e telas.
+- Tiro deixa o furo onde acertou, e os corpos caem com física.
+- Armas com mais detalhe e recarga com as mãos no lugar.
+- Dá para se afogar: debaixo d'água o fôlego acaba.
+- Bagunça e destruição espalhadas pelo mapa.
+- Entrar na raid ficou mais rápido, e não se atravessa mais parede.
+
 ## 2026-12-07
 - Tudo é vida: não existe mais fome nem sede. Comida e água recuperam um pouco de vida, bandagem recupera mais, e a vida volta sozinha, devagar, até a metade.
 - Kit sorteado só com armas simples: as melhores armas são as que você traz de volta.
