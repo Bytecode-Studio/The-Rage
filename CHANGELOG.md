@@ -4,6 +4,9 @@
 
 ## 2026-12-21
 - The Rage agora é só para computador: o jogo cresceu e passa a ser feito para o navegador do PC, com teclado e mouse ou controle. No celular aparece um aviso antes de abrir.
+- Gráficos: novo modo ULTRA para PC forte (1440p, visão extrema, sombra ultra) e mais opções: resolução até 4K, alcance da sombra, móveis vistos de fora e limite de FPS.
+- Chegar perto de uma vila não dá mais uma travadinha de meio segundo.
+- Móvel dentro de casa só se vasculha de dentro (pela janela não dá mais).
 - O mapa ficou menor: 1 x 1 km, com tudo mais perto.
 - Toda raid tem uma missão: achar 4 itens, entre 20 possíveis. Antes, um briefing e a chegada de helicóptero.
 - Cada item dá XP, um benefício na hora e um troféu. Dá para subir de nível.
