@@ -94,6 +94,12 @@ Sorteie um kit: uma arma simples, uma pistola, munição e o básico para se cur
 
 ---
 
+## Um mapa menor, uma missão por raid
+
+O mapa agora tem 1 x 1 km: mais perto de tudo, menos caminhada e mais tensão. Toda raid começa com a **missão de achar 4 itens** (são 20 no catálogo, 4 sorteados por raid). Antes de o tempo contar há um briefing e a chegada de helicóptero. Cada item achado dá XP, um benefício na hora e um **troféu** para a prateleira do esconderijo. São 32 troféus (20 de item e 12 de marcos), com bônus pequenos e permanentes. Você também ganha nível com o XP.
+
+As mãos foram refeitas em primeira pessoa, e a recarga ficou mais natural: o carregador sai e entra preso na mão. O jogo ganhou 168 sons gravados (licença CC0): tiros, recarga, passos por superfície, infectados, portas e coleta. No celular, a resolução é maior, há menos efeitos pesados, os menus respeitam o notch e o botão FECHAR ficou grande.
+
 ## Um mapa que não perdoa
 
 <table>
@@ -176,7 +182,7 @@ Não existe nenhum arquivo de arte comprado ou baixado no jogo. Tudo é gerado p
 | **Personagens** | Esculpidos por campo de distância, com pele que dobra sem emenda e roupa em camadas |
 | **Animação** | Procedural: pés que acompanham a ladeira, mãos na arma, quedas e o infectado que levanta do chão |
 | **Cidade** | Montada a partir de plantas, com cômodos, escadas, móveis e portas que os infectados forçam |
-| **Som** | 100% sintetizado: vozes dos infectados, armas com eco, sirene, vento e chuva |
+| **Som** | 168 sons gravados (CC0) carregados sob demanda, com som sintetizado como reserva: armas com eco, passos por superfície, infectados, sirene, vento e chuva |
 | **Visual** | Desenho animado em 3D: cores chapadas, traço de tinta, céu pintado e grama em tufos |
 
 ---
@@ -249,6 +255,8 @@ Na primeira raid, um tutorial curto mostra o que cada botão faz.
 THE RAGE is a first-person survival and extraction game with a 3D cartoon look, played in the browser on PC and phone. Pack your bag in the bunker, raid the city, the woods and the military base, then reach the flare and call the chopper. Extract and everything you carry is yours. Die and you lose it all.
 
 Your bunker shows everything you own: every gun on its own spot of the wall, food and medicine on the shelves, scrap on the workbench, where you craft bandages, grenades, ammo, guns and a tactical backpack. Other survivors share your raid live, leave notes on the map and drop their loot when they die. Weekly leaderboard, a community goal and a daily event for everyone.
+
+Every raid starts with a mission: find 4 items (20 in the catalog, 4 drawn per raid) on a 1 x 1 km map, after a briefing and a helicopter drop. Each item gives XP, an instant perk and a trophy for the 3D shelf in your bunker (32 trophies, small permanent bonuses). Hands were rebuilt in first person with a more natural reload, and the game now has 168 recorded CC0 sounds. On phones: higher resolution, lighter effects, menus inside the safe area (notch) and a big CLOSE button.
 
 Built for the web with Three.js and Vite: code-sculpted (SDF) characters, procedural animation, synthesized audio and touch controls, now open source as [bytecode-touch](https://github.com/Bytecode-Studio/bytecode-touch).
 
