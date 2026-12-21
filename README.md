@@ -4,7 +4,7 @@
 <p>Sobrevivência e extração em primeira pessoa, com cara de desenho animado em 3D. Entre, saqueie, chegue ao resgate. Ou perca tudo.</p>
 <p>
 <img src="https://img.shields.io/badge/g%C3%AAnero-sobreviv%C3%AAncia%20%C2%B7%20extra%C3%A7%C3%A3o-b3121b?style=flat-square&labelColor=140a0a" alt="Sobrevivência e extração">
-<img src="https://img.shields.io/badge/plataforma-navegador%20%C2%B7%20PC%20e%20celular-948c88?style=flat-square&labelColor=140a0a" alt="Navegador, PC e celular">
+<img src="https://img.shields.io/badge/plataforma-navegador%20do%20computador-948c88?style=flat-square&labelColor=140a0a" alt="Navegador do computador">
 <img src="https://img.shields.io/badge/online-sobreviventes%20ao%20vivo-e8e0d6?style=flat-square&labelColor=140a0a" alt="Online">
 </p>
 <p>
@@ -98,7 +98,7 @@ Sorteie um kit: uma arma simples, uma pistola, munição e o básico para se cur
 
 O mapa agora tem 1 x 1 km: mais perto de tudo, menos caminhada e mais tensão. Toda raid começa com a **missão de achar 4 itens** (são 20 no catálogo, 4 sorteados por raid). Antes de o tempo contar há um briefing e a chegada de helicóptero. Cada item achado dá XP, um benefício na hora e um **troféu** para a prateleira do esconderijo. São 32 troféus (20 de item e 12 de marcos), com bônus pequenos e permanentes. Você também ganha nível com o XP.
 
-As mãos foram refeitas em primeira pessoa, e a recarga ficou mais natural: o carregador sai e entra preso na mão. O jogo ganhou 168 sons gravados (licença CC0): tiros, recarga, passos por superfície, infectados, portas e coleta. No celular, a resolução é maior, há menos efeitos pesados, os menus respeitam o notch e o botão FECHAR ficou grande.
+As mãos foram refeitas em primeira pessoa, e a recarga ficou mais natural: o carregador sai e entra preso na mão. O jogo ganhou 168 sons gravados (licença CC0): tiros, recarga, passos por superfície, infectados, portas e coleta.
 
 ## Um mapa que não perdoa
 
@@ -189,18 +189,17 @@ Não existe nenhum arquivo de arte comprado ou baixado no jogo. Tudo é gerado p
 
 ## Como foi feito
 
-THE RAGE é um jogo 100% web: roda direto no navegador, sem plugin e sem instalar nada, e o mesmo código serve o PC e o celular.
+THE RAGE é um jogo 100% web: roda direto no navegador do computador, sem plugin e sem instalar nada.
 
 | | |
 | --- | --- |
 | **Linguagem e build** | JavaScript moderno (módulos ES) empacotado com [Vite](https://vite.dev) |
 | **3D** | [Three.js](https://threejs.org) sobre WebGL, com luz em faixas e traço de desenho feitos em shader |
 | **Personagens e bichos** | Modelados por código com campos de distância (SDF), sem arquivos de modelo, e animados de forma procedural com cinemática inversa |
-| **Mundo** | Cidade, vilas, base militar e mata gerados por código a partir de plantas e regras, com níveis de detalhe para rodar leve no celular |
+| **Mundo** | Cidade, vilas, base militar e mata gerados por código a partir de plantas e regras, com níveis de detalhe por distância |
 | **Som** | Sintetizado em tempo real com a Web Audio API, com parte do trabalho em Web Workers para não travar o jogo |
 | **Online** | Um servidor em tempo real cuida da presença na raid, dos bilhetes, dos corpos, do placar e do evento do dia |
-| **Celular** | Controles de toque com multitoque, tela cheia e trava em paisagem. A base deles virou uma biblioteca aberta: [bytecode-touch](https://github.com/Bytecode-Studio/bytecode-touch) |
-| **Instalação** | Web app (PWA) que se instala na tela inicial e se atualiza sozinho |
+| **Atualização** | Web app (PWA) que se atualiza sozinho |
 
 ---
 
@@ -209,12 +208,11 @@ THE RAGE é um jogo 100% web: roda direto no navegador, sem plugin e sem instala
 | Onde | Como |
 | --- | --- |
 | **Computador** | [Jogue no navegador](https://the-rage.company/play), sem instalar nada |
-| **Android** | Abra [the-rage.company/play](https://the-rage.company/play) e escolha *Instalar app* |
-| **iPhone e iPad** | Abra [the-rage.company/play](https://the-rage.company/play) no Safari, toque em *Compartilhar* e em *Adicionar à Tela de Início* |
+| **Celular** | Não recomendado: o jogo é feito para o computador, e no celular aparece um aviso antes de abrir |
 
 O jogo se atualiza sozinho. A conta é criada na hora, sem cadastro; **Entrar com Google** (opcional) leva o seu bunker para outros aparelhos e reserva o seu nome, que é único.
 
-> Abriu pelo Instagram ou outro app? Toque nos três pontinhos e escolha *Abrir no navegador*: o navegador desses apps não deixa o jogo em tela cheia nem deitado.
+> Viu pelo Instagram no celular? Abra [the-rage.company/play](https://the-rage.company/play) no navegador do computador.
 
 <details>
 <summary><b>Controles no computador</b></summary>
@@ -234,16 +232,6 @@ O jogo se atualiza sozinho. A conta é criada na hora, sem cadastro; **Entrar co
 
 </details>
 
-<details>
-<summary><b>Controles no celular</b></summary>
-<br>
-
-Analógico à esquerda (empurre até o fim para correr), arraste a tela para olhar, botão grande para atirar (arraste nele para mirar enquanto atira). À direita ficam recarregar, agachar (segure para deitar) e pular; à esquerda, mira e granada. No alto, ao lado da pausa: arma, bolsa e lanterna. Vasculhar, abrir portas e chamar o resgate são automáticos. Quando agarrarem você, **agite o analógico** para se soltar.
-
-Na primeira raid, um tutorial curto mostra o que cada botão faz.
-
-</details>
-
 ---
 
 <details>
@@ -252,13 +240,13 @@ Na primeira raid, um tutorial curto mostra o que cada botão faz.
 
 **Strain Σ. The rage is back: faster, hungrier and afraid of nothing.**
 
-THE RAGE is a first-person survival and extraction game with a 3D cartoon look, played in the browser on PC and phone. Pack your bag in the bunker, raid the city, the woods and the military base, then reach the flare and call the chopper. Extract and everything you carry is yours. Die and you lose it all.
+THE RAGE is a first-person survival and extraction game with a 3D cartoon look, played in the browser on PC. Pack your bag in the bunker, raid the city, the woods and the military base, then reach the flare and call the chopper. Extract and everything you carry is yours. Die and you lose it all.
 
 Your bunker shows everything you own: every gun on its own spot of the wall, food and medicine on the shelves, scrap on the workbench, where you craft bandages, grenades, ammo, guns and a tactical backpack. Other survivors share your raid live, leave notes on the map and drop their loot when they die. Weekly leaderboard, a community goal and a daily event for everyone.
 
-Every raid starts with a mission: find 4 items (20 in the catalog, 4 drawn per raid) on a 1 x 1 km map, after a briefing and a helicopter drop. Each item gives XP, an instant perk and a trophy for the 3D shelf in your bunker (32 trophies, small permanent bonuses). Hands were rebuilt in first person with a more natural reload, and the game now has 168 recorded CC0 sounds. On phones: higher resolution, lighter effects, menus inside the safe area (notch) and a big CLOSE button.
+Every raid starts with a mission: find 4 items (20 in the catalog, 4 drawn per raid) on a 1 x 1 km map, after a briefing and a helicopter drop. Each item gives XP, an instant perk and a trophy for the 3D shelf in your bunker (32 trophies, small permanent bonuses). Hands were rebuilt in first person with a more natural reload, and the game now has 168 recorded CC0 sounds.
 
-Built for the web with Three.js and Vite: code-sculpted (SDF) characters, procedural animation, synthesized audio and touch controls, now open source as [bytecode-touch](https://github.com/Bytecode-Studio/bytecode-touch).
+Built for the web with Three.js and Vite: code-sculpted (SDF) characters, procedural animation and synthesized audio.
 
 Play for free at [the-rage.company/play](https://the-rage.company/play) · website: [the-rage.company](https://the-rage.company).
 

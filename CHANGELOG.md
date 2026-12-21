@@ -3,13 +3,13 @@
 > THE RAGE está em desenvolvimento. A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível.
 
 ## 2026-12-21
+- The Rage agora é só para computador: o jogo cresceu e passa a ser feito para o navegador do PC, com teclado e mouse ou controle. No celular aparece um aviso antes de abrir.
 - O mapa ficou menor: 1 x 1 km, com tudo mais perto.
 - Toda raid tem uma missão: achar 4 itens, entre 20 possíveis. Antes, um briefing e a chegada de helicóptero.
 - Cada item dá XP, um benefício na hora e um troféu. Dá para subir de nível.
 - 32 troféus numa prateleira 3D no esconderijo, com bônus pequenos e permanentes.
 - Mãos refeitas em primeira pessoa e recarga mais natural: o carregador sai e entra preso na mão.
 - 168 sons gravados: tiros, recarga, passos por superfície, infectados, portas e coleta.
-- No celular: resolução maior, menos efeitos pesados, menus dentro da área segura (notch) e botão FECHAR grande.
 - O jogo se recupera se a placa de vídeo do celular travar. O botão de instalar foi corrigido.
 
 ## 2026-12-19
