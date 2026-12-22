@@ -2,6 +2,13 @@
 
 > THE RAGE está em desenvolvimento. A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível.
 
+## 2026-12-22
+- Gráficos: raios de sol entre árvores, telhados e janelas, sombra que vai mais longe, sombra da lanterna e interior das casas mais escuro.
+- Configurações mostram a placa de vídeo que o navegador está usando, com uma dica se for a integrada.
+- Teclas trocáveis e campo de visão de 60 a 100 graus, no menu.
+- Som de acerto: um toque no corpo, um tink na cabeça e um baque quando o infectado cai.
+- Porta fechada se arromba com a faca: alguns golpes, e cada um faz barulho.
+
 ## 2026-12-21
 - The Rage agora é só para computador: o jogo cresceu e passa a ser feito para o navegador do PC, com teclado e mouse ou controle. No celular aparece um aviso antes de abrir.
 - Gráficos: novo modo ULTRA para PC forte (1440p, visão extrema, sombra ultra) e mais opções: resolução até 4K, alcance da sombra, móveis vistos de fora e limite de FPS.

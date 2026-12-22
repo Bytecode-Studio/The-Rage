@@ -229,6 +229,9 @@ O jogo se atualiza sozinho. A conta é criada na hora, sem cadastro; **Entrar co
 | `5` `6` `H` | Comer, beber, curar (tudo recupera vida) | `L` | Lanterna |
 | `Tab` | Mochila | `M` | Mapa |
 | `Esc` | Pausa | `P` | Resolução |
+| `V` | Faca (e arrombar porta fechada) | | |
+
+As teclas podem ser trocadas no menu, em CONFIGURAÇÕES, junto com o campo de visão.
 
 </details>
 
