@@ -10,6 +10,7 @@
 - Porta fechada se arromba com a faca: alguns golpes, e cada um faz barulho.
 - Vidraças das casas quebram no tiro e na explosão, com cacos e barulho que chama os infectados.
 - Objetos soltos pelo mapa (cadeira, caixa, lata, pneu, galão, mala, carrinho de mercado) se mexem: esbarrar empurra, tiro joga longe e explosão espalha.
+- Na chegada da raid, a câmera não fica mais dentro de árvore: procura um ponto livre para mostrar o helicóptero chegando.
 
 ## 2026-12-21
 - The Rage agora é só para computador: o jogo cresceu e passa a ser feito para o navegador do PC, com teclado e mouse ou controle. No celular aparece um aviso antes de abrir.
